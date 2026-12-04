@@ -1,0 +1,44 @@
+# ==========================================
+# Environnement Python
+# ==========================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# ==========================================
+# Tests et outils de développement
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Machine Learning et données générées
+# ==========================================
+data/raw/
+data/processed/
+artifacts/
+reports/figures/
+
+# ==========================================
+# MLflow
+# ==========================================
+mlflow.db
+mlflow.db-journal
+mlartifacts/
+
+# ==========================================
+# Système et éditeurs
+# ==========================================
+.DS_Store
+.idea/
+.vscode/
+*.swp
